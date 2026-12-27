@@ -158,3 +158,49 @@ footer .eyebrow{margin:0 0 7px}
   .cart-line{align-items:flex-start}
   .toast{bottom:14px;font-size:12px;line-height:1.5;gap:12px}
 }
+
+/* Brand, Georgian travel stories and responsive refinements */
+.brand{display:inline-flex;align-items:center;gap:7px}
+.brand-mark{display:inline-grid;place-items:center;width:30px;height:30px;background:var(--red);color:var(--paper);font:700 19px/1 Georgia,serif;letter-spacing:0;border-radius:50%}
+.header-actions{display:flex;align-items:center;gap:9px}
+.mobile-menu-trigger{display:none;width:42px;height:42px;align-items:center;justify-content:center;border:1.5px solid var(--ink);background:transparent;color:var(--ink)}
+.places-section{background:#e8dfce}
+.places-lead{font-size:clamp(16px,2vw,21px);line-height:1.65;max-width:680px;margin:0 0 30px}
+.landmark-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;align-items:stretch}
+.landmark-card{min-width:0;background:#f8f3e8;border:1.5px solid var(--ink);display:flex;flex-direction:column}
+.landmark-photo{height:190px;position:relative;overflow:hidden;background:#d0c7b7}
+.landmark-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+.landmark-card:hover .landmark-photo img{transform:scale(1.04)}
+.landmark-photo>span{position:absolute;left:10px;top:10px;background:var(--red);color:white;padding:6px 9px;font:500 13px Oswald}
+.landmark-copy{padding:15px;display:flex;flex-direction:column;flex:1}
+.landmark-copy .eyebrow{margin:0 0 9px}
+.landmark-copy h3{font:500 clamp(20px,2vw,27px)/1.16 Oswald,Impact,sans-serif;letter-spacing:0;margin:0 0 12px;overflow-wrap:anywhere}
+.landmark-copy>p:last-child{font-size:12px;line-height:1.65;margin:0}
+.places-footnote{font-size:10px;line-height:1.5;color:#666;margin:20px 0 0}
+.food-image img{object-position:center}
+@media(max-width:1050px){.landmark-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+  .topbar{position:sticky;top:0;flex-wrap:wrap;min-height:64px}
+  .brand-mark{width:26px;height:26px;font-size:17px}
+  .header-actions{margin-left:auto}
+  .mobile-menu-trigger{display:flex;width:38px;height:38px}
+  .topbar nav{display:none;order:3;flex:0 0 100%;width:100%;padding:8px 0 5px;border-top:1px solid #c9c0b1;gap:0;flex-direction:column}
+  .topbar nav.nav-open{display:flex}
+  .topbar nav a{padding:12px 4px;border-bottom:1px solid #d6cdbd;font-size:11px}
+  .cart-trigger{padding:9px 10px}
+  .places-section{padding-top:48px;padding-bottom:48px}
+  .places-lead{font-size:15px;line-height:1.65;margin-bottom:22px}
+  .landmark-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .landmark-photo{height:220px}
+  .landmark-copy{padding:15px}
+  .landmark-copy h3{font-size:25px}
+  .landmark-copy>p:last-child{font-size:13px}
+  .food-image{height:250px}
+  .food-content h3{font-size:23px;line-height:1.22;letter-spacing:0}
+  .display{font-weight:400;line-height:1.08;letter-spacing:0;overflow-wrap:normal;word-break:normal}
+  .poster-bottom b{font-weight:400;line-height:1.15;letter-spacing:0}
+  .booking-poster b{font-weight:400;line-height:1.15;letter-spacing:0}
+  .ticker{letter-spacing:.08em}
+}
+
+.brand .brand-mark{color:var(--paper)}

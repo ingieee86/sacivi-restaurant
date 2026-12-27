@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#e8dfce"/>
+  <path d="M0 620 280 350l180 170 190-240 250 270 120-120 180 190v180H0z" fill="#d5c9b5"/>
+  <circle cx="930" cy="180" r="72" fill="#e52d20" opacity=".9"/>
+  <text x="600" y="730" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" letter-spacing="8" fill="#171714">САЦИВИ</text>
+</svg>

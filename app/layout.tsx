@@ -3,7 +3,8 @@ import "./globals.css";
 
 export const metadata: Metadata = {
   title: "САЦИВИ — грузинская кухня",
-  description: "Грузинская кухня. Большая любовь. Хинкали, хачапури и настоящее гостеприимство.",
+  description: "Грузинская кухня, традиционные блюда и истории достопримечательностей Грузии.",
+  icons: { icon: "/icon.svg", shortcut: "/icon.svg" },
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
