@@ -59,13 +59,13 @@ export default function Home() {
     </section>
 
     <div className="demo-notice">ДЕМО-ПРОЕКТ · ЗАКАЗЫ И БРОНИРОВАНИЕ НЕ ОТПРАВЛЯЮТСЯ · ДАННЫЕ НЕ СОХРАНЯЮТСЯ</div>
-    <div className="ticker">ХИНКАЛИ ✳ ХАЧАПУРИ ✳ ТРАДИЦИИ ✳ ГОСТЕПРИИМСТВО ✳ ХИНКАЛИ ✳ ХАЧАПУРИ ✳</div>
+    <div className="ticker">ХИНКАЛИ · ХАЧАПУРИ · ТРАДИЦИИ · ГОСТЕПРИИМСТВО · ХИНКАЛИ · ХАЧАПУРИ ·</div>
 
     <section className="section menu-section" id="menu">
       <div className="section-heading"><div><p className="eyebrow red-text">01 / НАША КУХНЯ</p><h2 className="display">МЕНЮ<span>.</span></h2></div><p className="eyebrow right-note">СВЕЖЕЕ<br/>С ЛЮБОВЬЮ</p></div>
       <div className="filters">{categories.map(c => <button key={c} className={category === c ? "filter active" : "filter"} onClick={() => setCategory(c)}>{c}</button>)}</div>
       <div className="food-grid">{visible.map(d => <article className="food-card" key={d.id}>
-        <div className="food-image"><img src={d.image} alt={d.name}/>{d.tag && <span className="food-tag">{d.tag}</span>}</div>
+        <div className="food-image"><img src={d.image} alt={`Фотография блюда: ${d.name}`} loading="lazy" decoding="async"/>{d.tag && <span className="food-tag">{d.tag}</span>}</div>
         <div className="food-content"><p className="eyebrow red-text">{d.category}</p><h3>{d.name}</h3><p className="food-desc">{d.description}</p><details><summary>Состав блюда</summary><p>{d.ingredients}</p></details><div className="food-bottom"><b>{rub(d.price)}</b><button onClick={() => change(d, 1)}>+ ДОБАВИТЬ</button></div></div>
       </article>)}</div>
     </section>
