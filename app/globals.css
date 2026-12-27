@@ -204,3 +204,25 @@ footer .eyebrow{margin:0 0 7px}
 }
 
 .brand .brand-mark{color:var(--paper)}
+
+
+/* Small Georgian landmark photo notes — images stay beside, never behind, text. */
+.georgia-inset{padding-top:24px;padding-bottom:24px;background:var(--paper)}
+.landmark-note{display:grid;grid-template-columns:minmax(180px, 32%) minmax(0,1fr);gap:22px;align-items:center;margin:34px 0 0;padding:16px;background:#eee5d5;border:1px solid #d5c9b5;max-width:880px}
+.landmark-note img{display:block;width:100%;height:160px;object-fit:cover;min-width:0}
+.landmark-note .eyebrow{margin:0 0 8px;font-size:9px}
+.landmark-note h3{font:500 clamp(22px,2.5vw,30px)/1.15 Oswald,Impact,sans-serif;margin:0 0 8px}
+.landmark-note p:last-child{font-size:12px;line-height:1.65;margin:0;max-width:620px}
+.landmark-note-compact{grid-template-columns:180px minmax(0,1fr);max-width:720px;margin:0 0 0 auto;padding:12px;gap:16px}
+.landmark-note-compact img{height:118px}
+.story-copy .landmark-note{color:var(--ink);margin-top:24px}
+.booking-section>.landmark-note{margin-top:34px;margin-left:auto}
+@media(max-width:600px){
+ .georgia-inset{padding-top:18px;padding-bottom:18px}
+ .landmark-note,.landmark-note-compact{grid-template-columns:112px minmax(0,1fr);gap:12px;padding:10px;margin-top:20px}
+ .landmark-note img,.landmark-note-compact img{height:104px}
+ .landmark-note h3{font-size:20px}
+ .landmark-note p:last-child{font-size:11px;line-height:1.5}
+ .landmark-note .eyebrow{font-size:8px;letter-spacing:.08em}
+ .story-copy .landmark-note{margin-top:20px}
+}
