@@ -226,3 +226,55 @@ footer .eyebrow{margin:0 0 7px}
  .landmark-note .eyebrow{font-size:8px;letter-spacing:.08em}
  .story-copy .landmark-note{margin-top:20px}
 }
+
+/* Editorial Georgia inserts: photographs are part of the page rhythm, not cards. */
+.landmark-note,
+.landmark-note-compact{
+  width:min(100%, 980px);
+  max-width:980px;
+  margin:56px auto 0;
+  padding:0;
+  border:0;
+  background:transparent;
+  display:grid;
+  grid-template-columns:minmax(260px, 42%) minmax(0,1fr);
+  gap:clamp(22px,4vw,48px);
+  align-items:center;
+  color:var(--ink);
+}
+.landmark-note img,
+.landmark-note-compact img{
+  display:block;
+  width:100%;
+  height:clamp(190px, 23vw, 270px);
+  object-fit:cover;
+  min-width:0;
+  box-shadow:0 12px 30px rgba(37,27,17,.10);
+}
+.landmark-note > div{position:relative;padding:8px 0 8px 20px;}
+.landmark-note > div::before{content:"";position:absolute;left:0;top:8px;bottom:8px;width:2px;background:var(--red);}
+.landmark-note .eyebrow{margin:0 0 12px;font-size:9px;letter-spacing:.16em;}
+.landmark-note h3{font:500 clamp(28px,3.2vw,42px)/1.08 Oswald,Impact,sans-serif;letter-spacing:-.01em;margin:0 0 12px;}
+.landmark-note p:last-child{font-size:clamp(13px,1.15vw,15px);line-height:1.75;margin:0;max-width:510px;}
+.georgia-inset{padding:42px 6%;background:var(--paper);}
+.georgia-inset .landmark-note{margin:0 auto;}
+.menu-section > .landmark-note{margin-top:76px;margin-left:auto;margin-right:0;}
+.story-copy .landmark-note{margin:42px 0 0;width:100%;grid-template-columns:minmax(190px, 38%) minmax(0,1fr);gap:24px;color:var(--paper);}
+.story-copy .landmark-note img{height:190px;box-shadow:none;}
+.story-copy .landmark-note > div{padding-left:16px;}
+.story-copy .landmark-note > div::before{background:#e8c9a0;}
+.story-copy .landmark-note .eyebrow{color:#e8c9a0;}
+.story-copy .landmark-note h3{font-size:clamp(23px,2.4vw,32px);}
+.story-copy .landmark-note p:last-child{font-size:12px;line-height:1.65;}
+.booking-section > .landmark-note{margin:76px auto 0;}
+@media(max-width:760px){
+  .landmark-note,.landmark-note-compact{grid-template-columns:minmax(0,1fr);gap:16px;margin-top:42px;}
+  .landmark-note img,.landmark-note-compact img{height:clamp(190px,54vw,270px);}
+  .landmark-note > div{padding:4px 0 4px 15px;}
+  .landmark-note h3{font-size:30px;}
+  .landmark-note p:last-child{font-size:13px;}
+  .georgia-inset{padding:30px 6%;}
+  .menu-section > .landmark-note,.booking-section > .landmark-note{margin-top:48px;}
+  .story-copy .landmark-note{grid-template-columns:minmax(0,1fr);gap:15px;margin-top:32px;}
+  .story-copy .landmark-note img{height:210px;}
+}
